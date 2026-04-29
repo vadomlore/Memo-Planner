@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "type": "command",
+        "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File __ARCHIVE_SCRIPT_PATH__",
+        "timeout": 10
+      }
+    ]
+  }
+}

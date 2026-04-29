@@ -1,0 +1,8 @@
+{
+  "includeDebugHook": false,
+  "archiveRootDir": "%USERPROFILE%\\.memo-planner\\chat-log",
+  "workspacePaths": [
+    "C:\\path\\to\\repo-a",
+    "C:\\path\\to\\repo-b"
+  ]
+}

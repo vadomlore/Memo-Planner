@@ -1,0 +1,77 @@
+{
+  "outputPath": "data/daily_log.json",
+  "timeSlots": {
+    "morning": "09:30",
+    "noon": "12:00",
+    "evening": "17:00",
+    "night": "21:00"
+  },
+  "locationRules": {
+    "1": {
+      "name": "武侯区 国际花园",
+      "district": "武侯区",
+      "address": "武侯区 国际花园",
+      "latitude": 30.6312,
+      "longitude": 104.0430
+    },
+    "2": {
+      "name": "成都西芯大道7号 西门子创新中心",
+      "district": "郫都区",
+      "address": "成都西芯大道7号 西门子创新中心",
+      "latitude": 30.7583,
+      "longitude": 103.9337
+    },
+    "3": {
+      "name": "武侯区 国际花园",
+      "district": "武侯区",
+      "address": "武侯区 国际花园",
+      "latitude": 30.6312,
+      "longitude": 104.0430
+    },
+    "4": {
+      "name": "成都西芯大道7号 西门子创新中心",
+      "district": "郫都区",
+      "address": "成都西芯大道7号 西门子创新中心",
+      "latitude": 30.7583,
+      "longitude": 103.9337
+    },
+    "5": {
+      "name": "武侯区 国际花园",
+      "district": "武侯区",
+      "address": "武侯区 国际花园",
+      "latitude": 30.6312,
+      "longitude": 104.0430
+    },
+    "6": {
+      "name": "武侯区 国际花园",
+      "district": "武侯区",
+      "address": "武侯区 国际花园",
+      "latitude": 30.6312,
+      "longitude": 104.0430
+    },
+    "7": {
+      "name": "武侯区 国际花园",
+      "district": "武侯区",
+      "address": "武侯区 国际花园",
+      "latitude": 30.6312,
+      "longitude": 104.0430
+    }
+  },
+  "hotEvents": {
+    "enabled": true,
+    "maxItems": 7,
+    "sources": [
+      {
+        "name": "Baidu Realtime",
+        "type": "baidu_realtime",
+        "url": "https://top.baidu.com/api/board?platform=wise&tab=realtime"
+      },
+      {
+        "name": "Toutiao Hot Board",
+        "type": "toutiao_hot_board",
+        "url": "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc"
+      }
+    ]
+  },
+  "requestTimeoutSeconds": 20
+}
